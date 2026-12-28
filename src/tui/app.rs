@@ -79,14 +79,14 @@ impl ActionKind {
             Self::CompressWeb => "Compress for Web (Balanced MP4)",
             Self::Cut => "Cut / Trim Clip",
             Self::Gif => "Convert to Crisp GIF",
-            Self::ExtractAudio => "Extract Audio (MP3 / WAV / FLAC / Opus)",
-            Self::Resize => "Resize Video (1080p / 720p / 480p / Vertical)",
+            Self::ExtractAudio => "Extract Audio (MP3 / WAV / FLAC)",
+            Self::Resize => "Resize Video (1080p / 720p / Vertical)",
             Self::Speed => "Change Speed (2x / 1.5x / 0.5x)",
             Self::Silence => "Remove Silent Pauses",
-            Self::Frame => "Extract Frame / Thumbnail (PNG / JPG / WebP)",
-            Self::Rotate => "Rotate / Flip Video (90 / 180 / 270 / Flip)",
+            Self::Frame => "Extract Frame (PNG / JPG / WebP)",
+            Self::Rotate => "Rotate / Flip Video (90 / 180 / Flip)",
             Self::Mute => "Mute Video (Instant Lossless)",
-            Self::Convert => "Convert Format (MP4 / WebM / MKV / ...)",
+            Self::Convert => "Convert Format (MP4 / WebM / MKV)",
         }
     }
 

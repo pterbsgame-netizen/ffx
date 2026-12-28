@@ -5,11 +5,10 @@ edition = "2024"
 description = "Human-friendly CLI and TUI wrapper around ffmpeg — stop googling ffmpeg flags"
 readme = "README.md"
 repository = "https://github.com/pterbsgame-netizen/ffx"
-homepage = "https://github.com/pterbsgame-netizen/ffx"
 license = "MIT"
 keywords = ["ffmpeg", "cli", "tui", "video", "media"]
 categories = ["command-line-utilities", "multimedia::video"]
-exclude = [".github/*"]
+exclude = [".github/*", "assets/*"]
 
 [dependencies]
 anyhow = "1.0.105"

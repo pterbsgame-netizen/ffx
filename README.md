@@ -9,6 +9,10 @@
 
 Single fast native binary (~2.6 MB). Built for **humans** (readable commands, live progress bars, interactive TUI wizard) and for **scripts & AI agents** (strict `--json`, `--dry-run`, `--explain`).
 
+<p align="center">
+  <img src="assets/demo.gif" alt="ffx CLI and interactive TUI demo" width="900">
+</p>
+
 ---
 
 ## Stop googling this -> Type this
